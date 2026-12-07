@@ -2,7 +2,9 @@
 
 Демонстрационные проекты сайтов, интерфейсов и автоматизации.
 
-[Портфолио и разборы работ](https://skrlv.github.io/sergey-portfolio-demo/)
+**[Открыть подборку сайтов ARSAN ↗](https://skrlv.github.io/skrlov-portfolio/)**
+
+[Все кейсы, услуги и бриф](https://skrlv.github.io/sergey-portfolio-demo/)
 
 ## Проекты
 
@@ -14,6 +16,7 @@
 | Форма | Архитектурные проекты, фильтры и краткий бриф | [Демо](https://skrlv.github.io/forma-architecture-demo/) · [Код](https://github.com/skrlv/forma-architecture-demo) |
 | Пауза | Меню кофейни, поиск, фильтры и избранное | [Демо](https://skrlv.github.io/pauza-coffee-demo/) · [Код](https://github.com/skrlv/pauza-coffee-demo) |
 | Тише | Выбор дома, дат и гостей, демонстрационный расчёт | [Демо](https://skrlv.github.io/tishe-retreat-demo/) · [Код](https://github.com/skrlv/tishe-retreat-demo) |
+| Nurislam | Выбор автомобиля, доступные даты и демо-бронирование | [Демо](https://skrlv.github.io/nurislam-rental-demo/) · [Код](https://github.com/skrlv/nurislam-rental-demo) |
 | G2 — демо | Статическая витрина одежды, размеры и корзина | [Демо](https://skrlv.github.io/g2-fashion-demo/) · [Код](https://github.com/skrlv/g2-fashion-demo) |
 
 ## Как читать эти работы
