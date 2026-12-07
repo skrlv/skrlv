@@ -2,7 +2,7 @@
 
 Демонстрационные проекты сайтов, интерфейсов и автоматизации.
 
-**[Открыть подборку сайтов ARSAN ↗](https://skrlv.github.io/skrlov-portfolio/)**
+**[Открыть подборку сайтов ARSAN](https://skrlv.github.io/skrlov-portfolio/)**
 
 Главный пример — [автопрокат Nurislam](https://skrlv.github.io/nurislam-rental-demo/) и [календарь заявок](https://skrlv.github.io/nurislam-rental-demo/crm.html).
 
